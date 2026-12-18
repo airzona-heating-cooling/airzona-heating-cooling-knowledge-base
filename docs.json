@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "AirZona Heating & Cooling LLC Knowledge Base",
+  "name": "Tucson Air Conditioning Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -13,8 +13,22 @@
       {
         "group": "Systems & Equipment",
         "pages": [
+          "compressor-failure-repair",
           "ductless-mini-split-system-repair",
+          "heat-pump-cooling-repair",
           "licensed-hvac-contractor"
+        ]
+      },
+      {
+        "group": "Indoor Air Quality",
+        "pages": [
+          "air-filter"
+        ]
+      },
+      {
+        "group": "Efficiency & Sizing",
+        "pages": [
+          "seer-rating-impact-on-repair"
         ]
       },
       {
@@ -24,16 +38,29 @@
           "ac-refrigerant-recharge",
           "ac-electrical-system-diagnosis",
           "r-410a-refrigerant-service",
+          "r-32-refrigerant-service",
           "condenser-fan-motor-replacement",
+          "capacitor-replacement",
           "contactor-replacement",
           "ac-condensate-drain-line",
           "electrical-connections",
-          "frozen-evaporator-coil"
+          "ac-not-cooling",
+          "frozen-evaporator-coil",
+          "clogged-condensate-drain-line",
+          "coolant-leak",
+          "refrigerant-line-set"
+        ]
+      },
+      {
+        "group": "Standards & Certifications",
+        "pages": [
+          "nate-certified-ac-technician"
         ]
       },
       {
         "group": "AC Repair",
         "pages": [
+          "thermal-expansion-valve",
           "ac-short-cycling",
           "hvac-repair-warranty"
         ]
@@ -41,20 +68,29 @@
       {
         "group": "AC Maintenance",
         "pages": [
+          "evaporator-coil-cleaning",
           "cooling-thermostat-calibration",
-          "system-calibration"
+          "manufacturer-warranty",
+          "system-calibration",
+          "10-year-parts-warranty"
         ]
       },
       {
         "group": "More Topics",
         "pages": [
           "txv-valve",
+          "ac-pressure-switch",
           "circuit-board",
           "split-system-air-conditioner",
+          "packaged-hvac-system-cooling-repair",
           "drainage-system",
+          "no-cool-air",
           "cooling-loss-diagnosis",
           "high-head-pressure",
-          "air-conditioning-circuit-breaker"
+          "low-suction-pressure",
+          "air-conditioning-circuit-breaker",
+          "single-stage-air-conditioner",
+          "air-quality-control"
         ]
       },
       {
