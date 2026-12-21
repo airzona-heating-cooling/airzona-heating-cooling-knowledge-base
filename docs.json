@@ -48,13 +48,15 @@
           "frozen-evaporator-coil",
           "clogged-condensate-drain-line",
           "coolant-leak",
-          "refrigerant-line-set"
+          "refrigerant-line-set",
+          "ac-electrical-wiring"
         ]
       },
       {
         "group": "Standards & Certifications",
         "pages": [
-          "nate-certified-ac-technician"
+          "nate-certified-ac-technician",
+          "nate-certified-installation"
         ]
       },
       {
@@ -72,7 +74,8 @@
           "cooling-thermostat-calibration",
           "manufacturer-warranty",
           "system-calibration",
-          "10-year-parts-warranty"
+          "10-year-parts-warranty",
+          "labor-warranty"
         ]
       },
       {
@@ -95,7 +98,9 @@
           "high-head-pressure",
           "low-suction-pressure",
           "air-conditioning-circuit-breaker",
+          "ceiling-cassette-unit",
           "single-stage-air-conditioner",
+          "return-air-plenum",
           "air-quality-control"
         ]
       },
