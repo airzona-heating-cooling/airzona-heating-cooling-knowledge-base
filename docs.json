@@ -28,7 +28,8 @@
       {
         "group": "Efficiency & Sizing",
         "pages": [
-          "seer-rating-impact-on-repair"
+          "seer-rating-impact-on-repair",
+          "seer2-efficiency-rating"
         ]
       },
       {
@@ -48,8 +49,10 @@
           "frozen-evaporator-coil",
           "clogged-condensate-drain-line",
           "coolant-leak",
+          "ac-system-replacement",
           "refrigerant-line-set",
-          "ac-electrical-wiring"
+          "ac-electrical-wiring",
+          "electrical-disconnect-box"
         ]
       },
       {
@@ -101,6 +104,7 @@
           "ceiling-cassette-unit",
           "single-stage-air-conditioner",
           "return-air-plenum",
+          "duct-insulation",
           "air-quality-control"
         ]
       },
